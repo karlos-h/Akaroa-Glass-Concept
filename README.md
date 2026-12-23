@@ -77,7 +77,7 @@ Verified, not assumed:
 Tracked under **Unreleased** in [CHANGELOG.md](CHANGELOG.md). The short version:
 
 - [ ] Real phone number: replace `027 000 0000` and the `tel:+64270000000` hrefs
-- [ ] Real email: confirm `johnny@akaroaglass.co.nz`
+- [ ] Real email: replace the placeholder `hello@example.com` and confirm the address
 - [ ] Real testimonials: three placeholders are visibly flagged in the page
 - [ ] Real photographs: four of them, named in [`images/README.txt`](images/README.txt)
 - [ ] Connect the quote form to a handler; it currently says plainly that it isn't connected

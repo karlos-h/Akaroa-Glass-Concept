@@ -151,7 +151,7 @@
       if (status) {
         status.textContent =
           'This form isn’t connected yet — ring Johnny on 027 000 0000 ' +
-          'or email johnny@akaroaglass.co.nz and he’ll sort you out.';
+          'or email hello@example.com and he’ll sort you out.';
       }
     });
 
