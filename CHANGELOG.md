@@ -14,7 +14,7 @@ Work required before this site can go live. Nothing here is started.
 - Replace the placeholder phone number `027 000 0000` with Johnny's real
   number, in the visible text, the eight `tel:+64270000000` hrefs, and the
   status message in `js/main.js`.
-- Confirm and replace the placeholder email `johnny@akaroaglass.co.nz`.
+- Confirm and replace the placeholder email `hello@example.com`.
 - Replace the three placeholder testimonials with real, permissioned customer
   quotes, and delete the `.quote-flag` spans that mark them as placeholders.
 - Add the four real photographs listed in `images/README.txt` and swap each
